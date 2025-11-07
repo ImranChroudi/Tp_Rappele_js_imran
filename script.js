@@ -37,7 +37,8 @@ students.push(student1,student2,student3 , student4);
 for(let i=0; i<students.length;i++){
   const nom = students[i].name;
   const moyenne = students[i].getAverageGrade(); 
-  console.log(`Nom : ${nom} - Moyenne : ${moyenne}`);
+  document.write("<h1>Liste des étudiants</h1>")
+  document.write(`<p> Nom : ${nom} - Moyenne : ${moyenne}</p>`);
 }
 
 
